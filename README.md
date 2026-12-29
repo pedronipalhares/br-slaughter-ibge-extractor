@@ -2,7 +2,7 @@
 
 **149 verified Python downloads** for tracking agricultural supply, food demand, input costs and trade. Each project includes code, a setup guide, an output schema and offline tests.
 
-Each project has its own public repository. Select a project below for setup instructions, source links and a reproducible example.
+Each project has its own public repository. [Search the complete catalog](https://github.com/pedronipalhares/equity-research-pipelines) by commodity, geography or provider and see the verified commit for each entry.
 
 [Download the catalog](catalog.csv) · [Climate and water](#climate-and-water) · [Consumer demand](#consumer-demand) · [Crops and inputs](#crops-and-inputs) · [Energy and biofuels](#energy-and-biofuels) · [Fresh produce](#fresh-produce) · [Livestock and meat](#livestock-and-meat) · [Macro and credit](#macro-and-credit) · [Market indicators](#market-indicators) · [Poultry and eggs](#poultry-and-eggs) · [Seafood](#seafood) · [Trade and logistics](#trade-and-logistics)
 
