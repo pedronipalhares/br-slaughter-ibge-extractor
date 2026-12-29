@@ -1,0 +1,24 @@
+{
+  "name": "Brazil · Slaughter IBGE",
+  "hosts": [
+    "apisidra.ibge.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_slaughter_ibge",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_SLAUGHTER_CATTLE_MONTHLY.csv",
+          "BR_SLAUGHTER_CHICKEN_MONTHLY.csv",
+          "BR_SLAUGHTER_HOG_MONTHLY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
