@@ -1,0 +1,24 @@
+{
+  "name": "US · Smithfield segments",
+  "hosts": [
+    "investors.smithfieldfoods.com"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "us_smithfield_segments",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "US_SMITHFIELD_SEGMENTS.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "US_SMITHFIELD_SEGMENTS.csv"
+      ]
+    }
+  ]
+}

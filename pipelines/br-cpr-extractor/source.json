@@ -1,0 +1,28 @@
+{
+  "name": "Brazil · CPR",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_cpr",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_CPR_AVERAGE_TICKET.csv",
+          "BR_CPR_COUNT.csv",
+          "BR_CPR_HEALTH.csv",
+          "BR_CPR_MARKET.csv",
+          "BR_CPR_REGISTRATIONS_CROP_YTD.csv",
+          "BR_CPR_STOCK.csv",
+          "BR_CPR_VINTAGES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

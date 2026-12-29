@@ -1,0 +1,10 @@
+pandas>=2.2,<3
+numpy>=2,<3
+requests>=2.32,<3
+python-dotenv>=1,<2
+urllib3>=2,<3
+pyarrow>=19,<24
+openpyxl>=3.1,<4
+xlrd>=2,<3
+py7zr>=0.22,<2
+python-calamine>=0.3,<1

@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · River levels grain corridors",
+  "hosts": [
+    "telemetriaws1.ana.gov.br",
+    "www.sgb.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_river_levels_grain_corridors",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_RIVER_LEVELS_GRAIN_CORRIDORS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

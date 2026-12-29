@@ -1,0 +1,27 @@
+{
+  "name": "US · Produce labor",
+  "hosts": [
+    "api.bls.gov"
+  ],
+  "credentials": [
+    "BLS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_produce_labor",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "BLS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_PRODUCE_LABOR_MONTHLY.csv",
+          "US_PRODUCE_LABOR_MONTHLY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "US · Produce movement",
+  "hosts": [
+    "marsapi.ams.usda.gov"
+  ],
+  "credentials": [
+    "AMS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_produce_movement",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "AMS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_AVOCADO_CROSSINGS_DAILY.csv",
+          "US_AVOCADO_CROSSINGS_DAILY_STATUS.csv",
+          "US_AVOCADO_MOVEMENT_ADJUSTMENTS.csv",
+          "US_AVOCADO_MOVEMENT_ADJUSTMENTS_STATUS.csv",
+          "US_PRODUCE_MOVEMENT_WEEKLY.csv",
+          "US_PRODUCE_MOVEMENT_WEEKLY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

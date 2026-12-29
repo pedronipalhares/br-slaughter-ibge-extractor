@@ -1,0 +1,36 @@
+{
+  "name": "Canada · Protein StatCan",
+  "hosts": [
+    "www150.statcan.gc.ca"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "ca_protein_statcan",
+      "args": [
+        "--csv-only"
+      ],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "CA_PROTEIN_CONSUMPTION_ANNUAL.csv",
+          "CA_PROTEIN_PRODUCTION_ANNUAL.csv",
+          "CA_LIVESTOCK_INVENTORY.csv",
+          "CA_LIVESTOCK_SUPPLY_DISPOSITION.csv",
+          "CA_POULTRY_EGGS_MONTHLY.csv",
+          "CA_LIVESTOCK_FARM_PRICES_MONTHLY.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "CA_PROTEIN_CONSUMPTION_ANNUAL.csv",
+        "CA_PROTEIN_PRODUCTION_ANNUAL.csv",
+        "CA_LIVESTOCK_INVENTORY.csv",
+        "CA_LIVESTOCK_SUPPLY_DISPOSITION.csv",
+        "CA_POULTRY_EGGS_MONTHLY.csv",
+        "CA_LIVESTOCK_FARM_PRICES_MONTHLY.csv"
+      ]
+    }
+  ]
+}

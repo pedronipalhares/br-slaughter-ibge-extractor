@@ -1,0 +1,27 @@
+{
+  "name": "US · Census beef imports",
+  "hosts": [
+    "api.census.gov"
+  ],
+  "credentials": [
+    "US_CENSUS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_census_beef_imports",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "US_CENSUS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_CENSUS_BEEF_IMPORTS.csv",
+          "US_CENSUS_CHICKEN_IMPORTS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

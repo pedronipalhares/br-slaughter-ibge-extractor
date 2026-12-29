@@ -1,0 +1,42 @@
+{
+  "name": "US · Produce trade",
+  "hosts": [
+    "api.census.gov",
+    "www.census.gov"
+  ],
+  "credentials": [
+    "US_CENSUS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_trade_release_calendar",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "US_TRADE_RELEASE_CALENDAR.csv",
+          "US_TRADE_RELEASE_CALENDAR_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    },
+    {
+      "name": "us_produce_trade",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "US_CENSUS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_PRODUCE_TRADE_MONTHLY.csv",
+          "US_PRODUCE_TRADE_MONTHLY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

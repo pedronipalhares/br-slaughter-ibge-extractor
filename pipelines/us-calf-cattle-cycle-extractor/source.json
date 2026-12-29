@@ -1,0 +1,54 @@
+{
+  "name": "US · Calf cattle cycle",
+  "hosts": [
+    "marsapi.ams.usda.gov",
+    "mpr.datamart.ams.usda.gov",
+    "www.ams.usda.gov"
+  ],
+  "credentials": [
+    "AMS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_ams_cattle_direct_slaughter",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "AMS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_AMS_CATTLE_DIRECT_SLAUGHTER_*.csv",
+          "US_AMS_CATTLE_DIRECT_SLAUGHTER_2477.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    },
+    {
+      "name": "us_calf_cattle_cycle",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "AMS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_CALF_AUCTION_WEEKLY.csv",
+          "US_FED_STEER_PRICE_WEEKLY.csv",
+          "US_CALF_CATTLE_CYCLE_WEEKLY.csv",
+          "US_CALF_CATTLE_PRICE_RATIO.csv",
+          "US_CALF_CATTLE_CYCLE_WEEKLY.csv.lineage.json"
+        ],
+        "assets": []
+      },
+      "required": [
+        "US_CALF_AUCTION_WEEKLY.csv",
+        "US_FED_STEER_PRICE_WEEKLY.csv",
+        "US_CALF_CATTLE_CYCLE_WEEKLY.csv",
+        "US_CALF_CATTLE_PRICE_RATIO.csv",
+        "US_CALF_CATTLE_CYCLE_WEEKLY.csv.lineage.json"
+      ]
+    }
+  ]
+}

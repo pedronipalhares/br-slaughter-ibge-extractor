@@ -1,0 +1,23 @@
+{
+  "name": "Paraguay · Beef exports",
+  "hosts": [
+    "comtradeapi.un.org"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "py_beef_exports",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "PY_BEEF_EXPORTS_BREAKDOWN.csv",
+          "PY_BEEF_EXPORTS_SUMMARY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

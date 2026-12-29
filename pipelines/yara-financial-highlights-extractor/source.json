@@ -1,0 +1,24 @@
+{
+  "name": "Yara financial highlights",
+  "hosts": [
+    "www.yara.com"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "yara_financial_highlights",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "YARA_FINANCIAL_HIGHLIGHTS.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "YARA_FINANCIAL_HIGHLIGHTS.csv"
+      ]
+    }
+  ]
+}

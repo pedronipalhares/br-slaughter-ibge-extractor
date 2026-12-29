@@ -1,0 +1,27 @@
+{
+  "name": "US · Produce trucking",
+  "hosts": [
+    "marsapi.ams.usda.gov"
+  ],
+  "credentials": [
+    "AMS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_produce_trucking",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "AMS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_PRODUCE_TRUCK_RATES_WEEKLY.csv",
+          "US_PRODUCE_TRUCK_RATES_WEEKLY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "US · Pork feed returns",
+  "hosts": [
+    "estimatedreturns.econ.iastate.edu"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "us_pork_feed_returns",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "US_PORK_FEED_RETURNS.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "US_PORK_FEED_RETURNS.csv"
+      ]
+    }
+  ]
+}

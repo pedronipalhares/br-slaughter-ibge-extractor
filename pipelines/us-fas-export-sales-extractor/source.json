@@ -1,0 +1,30 @@
+{
+  "name": "US · FAS export sales",
+  "hosts": [
+    "api.fas.usda.gov"
+  ],
+  "credentials": [
+    "FAS_API_KEY",
+    "USDA_API_KEY",
+    "USDA_GATS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_fas_export_sales",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "FAS_API_KEY",
+        "USDA_API_KEY",
+        "USDA_GATS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_FAS_EXPORT_SALES_WEEKLY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

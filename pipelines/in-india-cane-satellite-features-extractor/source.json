@@ -1,0 +1,34 @@
+{
+  "name": "India · Cane satellite features",
+  "hosts": [
+    "bhuvan-app1.nrsc.gov.in",
+    "bhuvan-ras2.nrsc.gov.in",
+    "bhuvan.nrsc.gov.in",
+    "esa-worldcover.s3.eu-central-1.amazonaws.com",
+    "github.com",
+    "hls.gsfc.nasa.gov",
+    "indiawris.gov.in",
+    "nsidc.org",
+    "onlinemaps.surveyofindia.gov.in"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "in_india_cane_satellite_features",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "IN_INDIA_CANE_SATELLITE_ADMISSION_QA.csv",
+          "IN_INDIA_CANE_SATELLITE_ANNUAL_FEATURES.csv",
+          "IN_INDIA_CANE_SATELLITE_PIXEL_FEATURES.csv",
+          "IN_INDIA_CANE_SATELLITE_SEASONAL_ANOMALIES.csv",
+          "IN_INDIA_CANE_SATELLITE_SOURCE_MANIFEST.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

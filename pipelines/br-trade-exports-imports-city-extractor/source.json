@@ -1,0 +1,30 @@
+{
+  "name": "Brazil · Trade exports imports city",
+  "hosts": [
+    "balanca.mdic.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_trade_exports_imports_city",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_EXPORTS_CITY_ENZYMES.csv",
+          "BR_EXPORTS_CITY_FOOD.csv",
+          "BR_EXPORTS_CITY_GRAINS.csv",
+          "BR_EXPORTS_CITY_SOY BYPRODUCTS.csv",
+          "BR_EXPORTS_CITY_SOY BYPRODUCTS_3TENTOS.csv",
+          "BR_IMPORTS_CITY_ENZYMES.csv",
+          "BR_IMPORTS_CITY_FOOD.csv",
+          "BR_IMPORTS_CITY_GRAINS.csv",
+          "BR_IMPORTS_CITY_SOY BYPRODUCTS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

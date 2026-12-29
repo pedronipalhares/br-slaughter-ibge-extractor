@@ -1,0 +1,22 @@
+{
+  "name": "US · Beef grading volume",
+  "hosts": [
+    "mymarketnews.ams.usda.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "us_beef_grading_volume",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "US_CATTLE_GRADING.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

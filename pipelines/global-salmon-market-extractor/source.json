@@ -1,0 +1,24 @@
+{
+  "name": "Global · Salmon market",
+  "hosts": [
+    "mowi.com"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_salmon_market",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_SALMON_MARKET_QUARTERLY.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "GLOBAL_SALMON_MARKET_QUARTERLY.csv"
+      ]
+    }
+  ]
+}

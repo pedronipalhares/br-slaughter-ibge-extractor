@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Procon SP retail prices",
+  "hosts": [
+    "www.procon.sp.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_procon_sp_retail_prices",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_PROCON_SP_Retail_Prices.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
