@@ -1,0 +1,26 @@
+{
+  "name": "Global · Avocado trade",
+  "hosts": [
+    "comtradeapi.un.org",
+    "ec.europa.eu"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_avocado_trade",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "EU_AVOCADO_IMPORTS_MONTHLY.csv",
+          "EU_AVOCADO_IMPORTS_MONTHLY_STATUS.csv",
+          "GLOBAL_AVOCADO_EXPORTS_ANNUAL.csv",
+          "GLOBAL_AVOCADO_EXPORTS_ANNUAL_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}

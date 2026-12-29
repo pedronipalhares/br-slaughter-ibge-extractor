@@ -1,0 +1,28 @@
+{
+  "name": "US · Mississippi river levels",
+  "hosts": [
+    "api.waterdata.usgs.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "us_mississippi_river_levels",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "US_RIVER_MISSISSIPPI_LEVELS_DAILY.csv",
+          "US_RIVER_MISSISSIPPI_LEVELS_LATEST.csv",
+          "US_RIVER_MISSISSIPPI_LEVELS_RAW.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "US_RIVER_MISSISSIPPI_LEVELS_DAILY.csv",
+        "US_RIVER_MISSISSIPPI_LEVELS_LATEST.csv",
+        "US_RIVER_MISSISSIPPI_LEVELS_RAW.csv"
+      ]
+    }
+  ]
+}

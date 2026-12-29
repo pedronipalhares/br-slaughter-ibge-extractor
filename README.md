@@ -1,8 +1,8 @@
 # Equity research data
 
-**147 verified Python downloads** for tracking agricultural supply, food demand, input costs and trade. Each project includes code, a setup guide, an output schema and offline tests.
+**149 verified Python downloads** for tracking agricultural supply, food demand, input costs and trade. Each project includes code, a setup guide, an output schema and offline tests.
 
-94 projects have dedicated repositories. The remaining 53 are independent folders on this branch. Their READMEs include commands for checking out one project at a time.
+94 projects have dedicated repositories. The remaining 55 are independent folders on this branch. Their READMEs include commands for checking out one project at a time.
 
 [Download the catalog](catalog.csv) · [Climate and water](#climate-and-water) · [Consumer demand](#consumer-demand) · [Crops and inputs](#crops-and-inputs) · [Energy and biofuels](#energy-and-biofuels) · [Fresh produce](#fresh-produce) · [Livestock and meat](#livestock-and-meat) · [Macro and credit](#macro-and-credit) · [Market indicators](#market-indicators) · [Poultry and eggs](#poultry-and-eggs) · [Seafood](#seafood) · [Trade and logistics](#trade-and-logistics)
 
@@ -41,6 +41,7 @@ Project | Provider | Research application
 [India · Cane satellite feasibility](https://github.com/pedronipalhares/in-india-cane-satellite-feasibility-extractor) | earth-search.aws.element84.com | Identify which cane regions have sufficient satellite observations for analysis. Coverage checks are a prerequisite for comparing vegetation signals.
 [India · Cane satellite features](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio/pipelines/in-india-cane-satellite-features-extractor) | bhuvan-app1.nrsc.gov.in, bhuvan-ras2.nrsc.gov.in | Compare satellite-derived features across cane regions. Review quality flags and observation coverage before interpreting a seasonal anomaly.
 [US · Crop drought](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio/pipelines/us-crop-drought-extractor) | agindrought.unl.edu | Compare the share of agricultural production exposed to drought across weeks. Check the severity class and geographic weighting.
+[US · Mississippi river levels](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio/pipelines/us-mississippi-river-levels-extractor) | api.waterdata.usgs.gov | Compare US river gauges with prior low-water periods to assess potential barge constraints. Thresholds are site-specific.
 
 ## Consumer demand
 
@@ -100,6 +101,7 @@ Project | Provider | Research application
 --- | --- | ---
 [California · Avocado market](https://github.com/pedronipalhares/ca-avocado-market-extractor) | docs.google.com | Compare California avocado arrivals, shipments and prices by size and grade. Reported subtotals can overlap with origin-level observations.
 [Global · Avocado destination trade](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio/pipelines/global-avocado-destination-trade-extractor) | comtradeapi.un.org | Compare avocado import growth across destinations. Avoid counting re-exports twice when estimating final consumption.
+[Global · Avocado trade](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio/pipelines/global-avocado-trade-extractor) | comtradeapi.un.org, ec.europa.eu | Reconcile avocado trade flows across reporting markets. Mirror statistics can differ because of shipping lags and valuation conventions.
 [Global · Avocado weather](https://github.com/pedronipalhares/global-avocado-weather-extractor) | api.open-meteo.com, power.larc.nasa.gov | Map temperature and precipitation anomalies to avocado-producing regions. Compare each origin at the appropriate stage of its harvest cycle.
 [Global · Produce FX](https://github.com/pedronipalhares/global-produce-fx-extractor) | estadisticas.bcrp.gob.pe, markets.newyorkfed.org | Convert produce costs across currencies and compare financing conditions with SOFR. Check the quotation direction before applying an exchange rate.
 [Global · Produce company events](https://github.com/pedronipalhares/global-produce-company-events-extractor) | data.sec.gov | Align peer disclosures and operating events with reported financial periods. Keep the announcement date distinct from the period covered.
